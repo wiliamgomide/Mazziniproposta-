@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposta Comercial Exclusiva | Mazzini Comunicação Visual</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        mazzini: {
+                            dark: '#0F172A',      // Azul-petróleo escuro
+                            slate: '#1E293B',     // Slate secundário
+                            cyan: '#0284C7',      // Cyan vibrante
+                            cyanLight: '#38BDF8', // Cyan brilho
+                            orange: '#F97316',    // Laranja/Âmbar oferta
+                            bg: '#F8FAFC',        // Fundo claro
+                            green: '#16A34A',     // Verde WhatsApp conversão
+                            greenHover: '#15803D'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-6px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            overflow-x: hidden;
+        }
+        .font-display {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        /* Grid background pattern for executive tech feel */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(2, 132, 199, 0.15) 1px, transparent 1px);
+            background-size: 24px 24px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-mazzini-cyan selection:text-white">
+
+    <!-- 1. CABEÇALHO EXCLUSIVO DA PROPOSTA -->
+    <header class="sticky top-0 z-40 bg-mazzini-dark/95 backdrop-blur-md border-b border-slate-800 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between py-3 gap-2">
+                <!-- Tag Superior -->
+                <div class="flex items-center gap-2 text-center sm:text-left">
+                    <span class="inline-flex h-2 w-2 rounded-full bg-mazzini-cyanLight animate-ping"></span>
+                    <span class="text-[11px] sm:text-xs font-semibold tracking-wider text-slate-300 uppercase">
+                        PROPOSTA COMERCIAL EXCLUSIVA <span class="text-mazzini-cyanLight mx-1">•</span> PREPARADA PARA <strong class="text-white">MAZZINI COMUNICAÇÃO VISUAL</strong>
+                    </span>
+                </div>
+
+                <!-- Botão Discreto Canto Superior Direito -->
+                <a href="https://wa.me/5554992049275?text=Ol%C3%A1!%20Estou%20analisando%20a%20proposta%20comercial%20do%20site%20da%20Mazzini%20Comunica%C3%A7%C3%A3o%20Visual%20e%20gostaria%20de%20aprovar." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-mazzini-green text-slate-200 hover:text-white border border-slate-700 hover:border-mazzini-green text-xs font-medium transition-all duration-200 shadow-sm">
+                    <i data-lucide="message-circle" class="w-3.5 h-3.5 text-mazzini-green group-hover:text-white"></i>
+                    <span>Aprovar Proposta no WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION (ABERTURA DE IMPACTO) -->
+    <section class="relative bg-mazzini-dark text-white overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Efeitos visuais de fundo -->
+        <div class="absolute inset-0 bg-grid-pattern opacity-40"></div>
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-mazzini-cyan/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-mazzini-orange/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center">
+                <!-- Badge Oferta Black -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-mazzini-orange/15 border border-mazzini-orange/40 text-mazzini-orange text-xs sm:text-sm font-bold tracking-wide uppercase mb-6 shadow-sm">
+                    <span>🔥 CONDIÇÃO ESPECIAL BLACK • VÁLIDA POR TEMPO LIMITADO</span>
+                </div>
+
+                <!-- Headline (H1) -->
+                <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-[52px] font-extrabold tracking-tight leading-[1.15] text-white mb-6">
+                    A Mazzini já entrega acabamento impecável nas ruas de Barra Velha. Agora é hora de <span class="text-transparent bg-clip-text bg-gradient-to-r from-mazzini-cyanLight to-cyan-300">dominar as buscas no Google</span> e fechar orçamentos todos os dias.
+                </h1>
+
+                <!-- Subheadline -->
+                <p class="text-base sm:text-lg lg:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed mb-10 font-normal">
+                    Preparamos uma estrutura completa, rápida e focada em transformar visitantes de Barra Velha e Litoral Norte em pedidos de orçamento direto no seu WhatsApp.
+                </p>
+
+                <!-- CTAs -->
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://wa.me/5554992049275?text=Ol%C3%A1!%20Vi%20a%20proposta%20comercial%20para%20o%20site%20da%20Mazzini%20Comunica%C3%A7%C3%A3o%20Visual%20e%20quero%20garantir%20a%20condi%C3%A7%C3%A3o%20Black%20de%20R%24%20490%2C00!" 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 rounded-xl bg-mazzini-green hover:bg-mazzini-greenHover text-white font-display font-bold text-base sm:text-lg shadow-lg shadow-mazzini-green/30 transition-all duration-200 transform hover:-translate-y-0.5">
+                        <i data-lucide="message-square-plus" class="w-5 h-5"></i>
+                        <span>Garantir Condição Black pelo WhatsApp</span>
+                    </a>
+
+                    <a href="#diagnostico" 
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-slate-800/80 hover:bg-slate-800 text-white border border-slate-700 font-semibold text-base transition-all duration-200">
+                        <span>Ver Diagnóstico e Valores</span>
+                        <i data-lucide="arrow-down" class="w-4 h-4 text-mazzini-cyanLight"></i>
+                    </a>
+                </div>
+
+                <!-- Micro-indicadores de confiança -->
+                <div class="mt-12 pt-8 border-t border-slate-800/80 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+                    <div class="p-2">
+                        <p class="text-xs text-slate-400 uppercase tracking-wider">Foco Geográfico</p>
+                        <p class="font-display font-bold text-sm sm:text-base text-white mt-0.5">Barra Velha & Litoral Norte</p>
+                    </div>
+                    <div class="p-2">
+                        <p class="text-xs text-slate-400 uppercase tracking-wider">Prazo de Entrega</p>
+                        <p class="font-display font-bold text-sm sm:text-base text-mazzini-cyanLight mt-0.5">Até 10 Dias Úteis</p>
+                    </div>
+                    <div class="p-2">
+                        <p class="text-xs text-slate-400 uppercase tracking-wider">Pagamento Seguro</p>
+                        <p class="font-display font-bold text-sm sm:text-base text-white mt-0.5">50% Só Após Entrega</p>
+                    </div>
+                    <div class="p-2">
+                        <p class="text-xs text-slate-400 uppercase tracking-wider">Conversão Direta</p>
+                        <p class="font-display font-bold text-sm sm:text-base text-emerald-400 mt-0.5">WhatsApp Inteligente</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SEÇÃO DIAGNÓSTICO: O QUE A MAZZINI PERDE HOJE VS. O QUE VAI GANHAR -->
+    <section id="diagnostico" class="py-16 lg:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-14">
+            <span class="inline-block px-3 py-1 rounded-full bg-mazzini-cyan/10 text-mazzini-cyan font-semibold text-xs uppercase tracking-wider mb-3">
+                Diagnóstico Comercial & Posicionamento
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-mazzini-dark tracking-tight">
+                O que a Mazzini deixa na mesa hoje vs. O potencial com a nova estrutura
+            </h2>
+            <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                No setor de comunicação visual, quem aparece primeiro com autoridade e facilidade de orçamento fecha os melhores contratos.
+            </p>
+        </div>
+
+        <!-- Comparativo Lado a Lado (2 Colunas Contrastantes) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+            
+            <!-- COLUNA 1: O QUE PERDE HOJE (Alerta Vermelho/Âmbar Suave) -->
+            <div class="rounded-2xl bg-gradient-to-b from-red-50/90 to-amber-50/40 border border-red-200/80 p-6 sm:p-8 shadow-sm flex flex-col justify-between">
+                <div>
+                    <div class="flex items-center gap-3 pb-6 mb-6 border-b border-red-200/70">
+                        <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+                            <i data-lucide="alert-triangle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-red-600">Cenário Atual</span>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-slate-900">
+                                O que sua empresa PERDE hoje sem um site
+                            </h3>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-5">
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="x" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-slate-900 text-base">
+                                    Clientes prontos para comprar indo para a concorrência
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    Quem pesquisa no Google por <span class="font-medium text-slate-800">"fachada em ACM Barra Velha"</span> ou <span class="font-medium text-slate-800">"gráfica e adesivos"</span> encontra primeiro quem tem site profissional.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="x" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-slate-900 text-base">
+                                    Dependência exclusiva de indicação ou Instagram
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    O Instagram não organiza seus serviços por categoria nem posiciona sua empresa nas buscas locais do Google no momento em que o empresário precisa reformar a loja.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="x" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-slate-900 text-base">
+                                    Orçamentos desqualificados e perda de tempo
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    Sem um catálogo claro explicando seus serviços e materiais, você gasta tempo explicando o básico no WhatsApp antes mesmo de orçar.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="x" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-slate-900 text-base">
+                                    Perda de autoridade para grandes contratos B2B
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    Empresas maiores, construtoras e franquias exigem um site profissional antes de fechar fachadas e projetos de maior ticket.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-8 pt-4 border-t border-red-200/60 flex items-center gap-2 text-xs font-semibold text-red-700">
+                    <i data-lucide="trending-down" class="w-4 h-4"></i>
+                    <span>Custo invisível: oportunidades perdidas todos os meses na região.</span>
+                </div>
+            </div>
+
+            <!-- COLUNA 2: O QUE GANHA COM A NOVA ESTRUTURA (Destaque Cyan/Verde) -->
+            <div class="rounded-2xl bg-white border-2 border-mazzini-cyan/40 p-6 sm:p-8 shadow-xl shadow-mazzini-cyan/5 relative overflow-hidden flex flex-col justify-between">
+                <div class="absolute top-0 right-0 w-32 h-32 bg-mazzini-cyan/5 rounded-bl-full pointer-events-none"></div>
+                
+                <div>
+                    <div class="flex items-center gap-3 pb-6 mb-6 border-b border-slate-100">
+                        <div class="w-12 h-12 rounded-xl bg-mazzini-cyan/10 text-mazzini-cyan flex items-center justify-center shrink-0">
+                            <i data-lucide="rocket" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-mazzini-cyan">Nova Estrutura Mazzini</span>
+                            <h3 class="font-display text-xl sm:text-2xl font-bold text-mazzini-dark">
+                                O que a Mazzini GANHA com o novo site
+                            </h3>
+                        </div>
+                    </div>
+
+                    <ul class="space-y-5">
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-emerald-100 text-mazzini-green flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-mazzini-dark text-base">
+                                    Vitrine Comercial 24h por dia
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    Seus 4 pilares (<span class="font-medium text-mazzini-dark">Fachadas/Letreiros, Adesivos/Envelopamento, Banners/Lonas e Papelaria</span>) organizados para vender enquanto sua equipe produz.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-emerald-100 text-mazzini-green flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-mazzini-dark text-base">
+                                    Botões de Cotação Inteligente por Serviço
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    Cada serviço já manda o cliente para o WhatsApp com a mensagem pronta e específica do que ele precisa, agilizando seu atendimento comercial.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-emerald-100 text-mazzini-green flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-mazzini-dark text-base">
+                                    Posicionamento Local em Barra Velha e Litoral Norte
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    Estrutura otimizada para pesquisas locais orgânicas e preparada para anúncios futuros de alta conversão no Google Ads.
+                                </p>
+                            </div>
+                        </li>
+
+                        <li class="flex items-start gap-3.5">
+                            <div class="mt-1 w-6 h-6 rounded-full bg-emerald-100 text-mazzini-green flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-4 h-4 stroke-[2.5]"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-mazzini-dark text-base">
+                                    Autoridade Visual Imediata
+                                </h4>
+                                <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                    Design moderno e executivo que transmite o mesmo nível de exigência, precisão e acabamento que vocês entregam nas fachadas.
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="mt-8 pt-4 border-t border-slate-100 flex items-center gap-2 text-xs font-semibold text-mazzini-cyan">
+                    <i data-lucide="trending-up" class="w-4 h-4"></i>
+                    <span>Resultado: mais orçamentos qualificados e fechamento de tickets maiores.</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SIMULAÇÃO INTERATIVA DO CATÁLOGO INTELIGENTE (Demonstração prática do ganho) -->
+        <div class="mt-14 bg-mazzini-dark rounded-2xl p-6 sm:p-8 text-white shadow-xl border border-slate-800">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-6">
+                <div>
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-mazzini-cyan/20 text-mazzini-cyanLight text-xs font-semibold uppercase tracking-wider mb-2">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Demonstração Interativa do Projeto
+                    </span>
+                    <h3 class="font-display text-xl sm:text-2xl font-bold">
+                        Veja como seus clientes vão solicitar orçamentos no novo site:
+                    </h3>
+                    <p class="text-slate-400 text-sm mt-1">
+                        Clique em um dos 4 pilares abaixo para visualizar a mensagem automática que chegará no WhatsApp da Mazzini.
+                    </p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-6" id="pillar-buttons">
+                <button onclick="selectPillar(0)" class="pillar-btn active text-left p-4 rounded-xl border border-mazzini-cyan bg-slate-800/90 transition-all">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="building-2" class="w-5 h-5 text-mazzini-cyanLight"></i>
+                        <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-mazzini-cyan/20 text-mazzini-cyanLight">Pilar 01</span>
+                    </div>
+                    <p class="font-display font-bold text-sm text-white">Fachadas & Letreiros</p>
+                    <p class="text-xs text-slate-400 mt-0.5">ACM, Letra Caixa, Luminosos</p>
+                </button>
+
+                <button onclick="selectPillar(1)" class="pillar-btn text-left p-4 rounded-xl border border-slate-700/80 bg-slate-800/40 hover:bg-slate-800/70 transition-all">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="car" class="w-5 h-5 text-slate-400"></i>
+                        <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-slate-700 text-slate-300">Pilar 02</span>
+                    </div>
+                    <p class="font-display font-bold text-sm text-white">Adesivos & Envelopamento</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Frotas, Vitrines, Decoração</p>
+                </button>
+
+                <button onclick="selectPillar(2)" class="pillar-btn text-left p-4 rounded-xl border border-slate-700/80 bg-slate-800/40 hover:bg-slate-800/70 transition-all">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="flag" class="w-5 h-5 text-slate-400"></i>
+                        <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-slate-700 text-slate-300">Pilar 03</span>
+                    </div>
+                    <p class="font-display font-bold text-sm text-white">Banners & Lonas</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Faixas, Estruturas, Eventos</p>
+                </button>
+
+                <button onclick="selectPillar(3)" class="pillar-btn text-left p-4 rounded-xl border border-slate-700/80 bg-slate-800/40 hover:bg-slate-800/70 transition-all">
+                    <div class="flex items-center justify-between mb-2">
+                        <i data-lucide="layers" class="w-5 h-5 text-slate-400"></i>
+                        <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-slate-700 text-slate-300">Pilar 04</span>
+                    </div>
+                    <p class="font-display font-bold text-sm text-white">Papelaria & Gráfica</p>
+                    <p class="text-xs text-slate-400 mt-0.5">Cartões, Panfletos, Brindes</p>
+                </button>
+            </div>
+
+            <!-- Caixa de Preview da Mensagem -->
+            <div class="bg-slate-900/90 border border-slate-700/80 rounded-xl p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div class="flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-full bg-mazzini-green/20 text-mazzini-green flex items-center justify-center shrink-0 mt-0.5">
+                        <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Mensagem automática que o cliente envia:</p>
+                        <p id="whatsapp-preview-text" class="text-sm sm:text-base text-emerald-300 font-medium mt-1">
+                            "Olá equipe Mazzini! Vim pelo site e gostaria de solicitar um orçamento para Fachada em ACM / Letreiro para minha empresa."
+                        </p>
+                    </div>
+                </div>
+                <span class="shrink-0 text-xs px-3 py-1.5 rounded-lg bg-slate-800 text-slate-300 border border-slate-700">
+                    Lead 100% Qualificado
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. APRESENTAÇÃO DO ESCOPO ENTREGUE (O QUE ESTÁ INCLUSO NA ESTRUTURA) -->
+    <section class="py-16 lg:py-24 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-block px-3 py-1 rounded-full bg-mazzini-cyan/10 text-mazzini-cyan font-semibold text-xs uppercase tracking-wider mb-3">
+                    Escopo Completo do Projeto
+                </span>
+                <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-mazzini-dark tracking-tight">
+                    Tudo que já está contemplado na sua nova estrutura digital
+                </h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Entregamos a solução pronta para rodar, sem complicações técnicas e totalmente personalizada com a marca Mazzini.
+                </p>
+            </div>
+
+            <!-- Grid de Cards do Escopo -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="p-6 rounded-2xl bg-mazzini-bg border border-slate-200/80 hover:border-mazzini-cyan/50 transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-mazzini-dark text-mazzini-cyanLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                        <i data-lucide="smartphone" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        Design Exclusivo e 100% Responsivo
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Layout moderno alinhado à identidade da Mazzini, adaptado perfeitamente para <strong class="text-slate-800">Celular, Tablet e Computador</strong> — onde a maioria dos seus clientes pesquisa.
+                    </p>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="p-6 rounded-2xl bg-mazzini-bg border border-slate-200/80 hover:border-mazzini-cyan/50 transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-mazzini-dark text-mazzini-cyanLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                        <i data-lucide="layout-grid" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        Catálogo de Soluções com Cotação Direta
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Apresentação clara e persuasiva das suas linhas de serviço com botões estratégicos de cotação direta por categoria direto para o seu comercial.
+                    </p>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="p-6 rounded-2xl bg-mazzini-bg border border-slate-200/80 hover:border-mazzini-cyan/50 transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-mazzini-dark text-mazzini-cyanLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        Vitrine de Projetos & Diferenciais Técnicos
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Galeria de portfólio para exibir as fachadas e trabalhos reais já instalados pela Mazzini, reforçando qualidade de material, acabamento e prazo.
+                    </p>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="p-6 rounded-2xl bg-mazzini-bg border border-slate-200/80 hover:border-mazzini-cyan/50 transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-mazzini-dark text-mazzini-cyanLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                        <i data-lucide="help-circle" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        FAQ Estratégico Anti-Objeções
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Seção de perguntas frequentes respondendo dúvidas sobre instalação, prazos, garantia e atendimento em Barra Velha e região para acelerar o fechamento.
+                    </p>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="p-6 rounded-2xl bg-mazzini-bg border border-slate-200/80 hover:border-mazzini-cyan/50 transition-all duration-200 group">
+                    <div class="w-12 h-12 rounded-xl bg-mazzini-dark text-mazzini-cyanLight flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+                        <i data-lucide="gauge" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        WhatsApp Flutuante, Velocidade & SEO Local
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Carregamento ultrarrápido, botão flutuante de WhatsApp sempre acessível e estrutura otimizada para buscas locais em Barra Velha e Litoral Norte de SC.
+                    </p>
+                </div>
+
+                <!-- Item 6: Destaque Prazo de Entrega Garantido -->
+                <div class="p-6 rounded-2xl bg-gradient-to-br from-mazzini-dark to-slate-800 text-white border border-mazzini-cyan/40 shadow-lg flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute -right-6 -bottom-6 opacity-10">
+                        <i data-lucide="rocket" class="w-32 h-32"></i>
+                    </div>
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-mazzini-cyan/20 text-mazzini-cyanLight text-xs font-bold uppercase tracking-wider mb-4">
+                            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+                            <span>Prazo de Entrega Garantido</span>
+                        </div>
+                        <h3 class="font-display font-extrabold text-xl text-white leading-snug">
+                            Entrega completa do site no ar em até 10 dias úteis.
+                        </h3>
+                    </div>
+                    <p class="text-slate-300 text-sm mt-4 leading-relaxed">
+                        Agilidade total para a Mazzini começar a captar novos clientes ainda este mês.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SEÇÃO DE INVESTIMENTO — OFERTA ESPECIAL BLACK (ANCORAGEM DE PREÇO) -->
+    <section id="investimento" class="py-16 lg:py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <span class="inline-block px-3 py-1 rounded-full bg-mazzini-orange/15 text-mazzini-orange font-bold text-xs uppercase tracking-wider mb-3">
+                Condição Comercial Irresistível
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl lg:text-4xl font-extrabold text-mazzini-dark tracking-tight">
+                Investimento para colocar a Mazzini no topo das buscas
+            </h2>
+        </div>
+
+        <!-- Card Central de Alto Destaque -->
+        <div class="relative rounded-3xl bg-mazzini-dark text-white p-6 sm:p-10 lg:p-12 shadow-2xl border-2 border-mazzini-orange/60 overflow-hidden">
+            <!-- Glow decorativo -->
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-2/3 h-1 bg-gradient-to-r from-transparent via-mazzini-orange to-transparent"></div>
+            <div class="absolute -top-24 -right-24 w-72 h-72 bg-mazzini-orange/15 rounded-full blur-3xl pointer-events-none"></div>
+
+            <!-- Selo OFERTA BLACK FRIDAY -->
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-8 border-b border-slate-800">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-mazzini-orange to-amber-500 text-white font-display font-extrabold text-xs sm:text-sm tracking-wider uppercase shadow-md">
+                    <i data-lucide="flame" class="w-4 h-4 fill-current"></i>
+                    <span>OFERTA BLACK FRIDAY</span>
+                </div>
+                <span class="text-xs sm:text-sm text-slate-300 font-medium">
+                    Exclusivo para <strong class="text-white">Mazzini Comunicação Visual</strong>
+                </span>
+            </div>
+
+            <!-- Ancoragem de Preço -->
+            <div class="py-8 text-center">
+                <p class="text-slate-400 text-sm sm:text-base font-medium">
+                    Valor padrão desta estrutura completa: 
+                    <span class="line-through text-slate-400 font-bold text-lg sm:text-xl ml-1">De R$ 990,00</span>
+                </p>
+
+                <div class="mt-4 flex flex-col items-center justify-center">
+                    <span class="inline-block px-3 py-1 rounded-md bg-emerald-500/15 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-2">
+                        Mais de 50% de desconto na condição Black
+                    </span>
+                    <div class="flex items-baseline justify-center gap-2">
+                        <span class="text-xl sm:text-2xl font-display font-bold text-slate-300">Por apenas</span>
+                        <span class="font-display text-5xl sm:text-6xl lg:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-green-400 to-mazzini-orange tracking-tight">
+                            R$ 490,00
+                        </span>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 mt-2">
+                        Pagamento único pelo desenvolvimento completo • Sem mensalidades ocultas de criação
+                    </p>
+                </div>
+            </div>
+
+            <!-- Condições Facilitadas de Pagamento (Sem Risco para o Cliente) -->
+            <div class="bg-slate-800/70 border border-slate-700/80 rounded-2xl p-5 sm:p-7 mb-8">
+                <div class="flex items-center gap-2.5 mb-4">
+                    <div class="w-8 h-8 rounded-lg bg-mazzini-cyan/20 text-mazzini-cyanLight flex items-center justify-center">
+                        <i data-lucide="shield-check" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base sm:text-lg text-white">
+                        Condições Facilitadas de Pagamento (Risco Zero para a Mazzini):
+                    </h3>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <!-- Parcela 1 -->
+                    <div class="p-4 rounded-xl bg-slate-900/90 border border-slate-700/70">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-bold uppercase tracking-wider text-mazzini-cyanLight">1ª Etapa • No Ato</span>
+                            <span class="font-display font-extrabold text-lg text-white">R$ 245,00</span>
+                        </div>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            <strong class="text-white">50% de entrada</strong> no ato da aprovação (via Pix ou Cartão de Crédito à vista) para iniciar imediatamente.
+                        </p>
+                    </div>
+
+                    <!-- Parcela 2 -->
+                    <div class="p-4 rounded-xl bg-slate-900/90 border border-emerald-500/30">
+                        <div class="flex items-center justify-between mb-1.5">
+                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">2ª Etapa • Pós-Entrega</span>
+                            <span class="font-display font-extrabold text-lg text-white">R$ 245,00</span>
+                        </div>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            <strong class="text-white">50% restantes</strong> somente em até <strong class="text-emerald-400">30 dias após a entrega</strong> do site pronto — no Pix à vista ou Cartão em até <strong class="text-white">3x sem juros</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Garantia de Prazo -->
+                <div class="mt-4 pt-4 border-t border-slate-700/70 flex flex-col sm:flex-row items-center justify-center gap-2 text-center text-sm text-slate-200">
+                    <i data-lucide="check-circle-2" class="w-5 h-5 text-mazzini-green shrink-0"></i>
+                    <span><strong>Garantia de Prazo:</strong> Site entregue e funcionando no ar em até <strong>10 dias úteis</strong>.</span>
+                </div>
+            </div>
+
+            <!-- CTA Principal de Fechamento -->
+            <div class="text-center">
+                <a href="https://wa.me/5554992049275?text=Ol%C3%A1!%20Vi%20a%20proposta%20comercial%20para%20o%20site%20da%20Mazzini%20Comunica%C3%A7%C3%A3o%20Visual%20e%20quero%20garantir%20a%20condi%C3%A7%C3%A3o%20Black%20de%20R%24%20490%2C00!" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 sm:px-10 py-5 rounded-2xl bg-mazzini-green hover:bg-mazzini-greenHover text-white font-display font-extrabold text-base sm:text-xl shadow-xl shadow-mazzini-green/35 transition-all duration-200 transform hover:scale-[1.02] animate-pulse-slow">
+                    <i data-lucide="message-circle" class="w-6 h-6"></i>
+                    <span>Aprovar Proposta Black (R$ 490) no WhatsApp</span>
+                </a>
+                <p class="text-xs text-slate-400 mt-3">
+                    Atendimento direto pelo WhatsApp (54) 99204-9275 • Resposta imediata
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PRÓXIMOS PASSOS (3 PASSOS SIMPLES PARA COMEÇAR HOJE) -->
+    <section class="py-16 lg:py-20 bg-white border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="inline-block px-3 py-1 rounded-full bg-mazzini-cyan/10 text-mazzini-cyan font-semibold text-xs uppercase tracking-wider mb-3">
+                    Fluxo Simples e Rápido
+                </span>
+                <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-mazzini-dark tracking-tight">
+                    3 Passos Simples para Começar Hoje
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+                <!-- Linha conectora no desktop -->
+                <div class="hidden md:block absolute top-10 left-[16%] right-[16%] h-0.5 bg-gradient-to-r from-mazzini-cyan/30 via-mazzini-cyan to-mazzini-green/50 z-0"></div>
+
+                <!-- Passo 1 -->
+                <div class="relative z-10 bg-mazzini-bg rounded-2xl p-6 sm:p-8 border border-slate-200/90 text-center shadow-sm">
+                    <div class="w-14 h-14 rounded-2xl bg-mazzini-dark text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-md ring-4 ring-white">
+                        1
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        Confirme o Aceite
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Clique no botão desta página e confirme o aceite da condição Black diretamente pelo WhatsApp.
+                    </p>
+                </div>
+
+                <!-- Passo 2 -->
+                <div class="relative z-10 bg-mazzini-bg rounded-2xl p-6 sm:p-8 border border-slate-200/90 text-center shadow-sm">
+                    <div class="w-14 h-14 rounded-2xl bg-mazzini-cyan text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-md ring-4 ring-white">
+                        2
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        Entrada & Materiais
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Realize a entrada de 50% (R$ 245) e envie sua logo e fotos reais dos trabalhos já feitos pela Mazzini.
+                    </p>
+                </div>
+
+                <!-- Passo 3 -->
+                <div class="relative z-10 bg-mazzini-bg rounded-2xl p-6 sm:p-8 border border-slate-200/90 text-center shadow-sm">
+                    <div class="w-14 h-14 rounded-2xl bg-mazzini-green text-white font-display font-extrabold text-xl flex items-center justify-center mx-auto mb-5 shadow-md ring-4 ring-white">
+                        3
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-mazzini-dark mb-2">
+                        Site no Ar em até 10 Dias
+                    </h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Em até 10 dias seu site está no ar gerando orçamentos (e você só paga o restante em até 30 dias após a entrega).
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="bg-mazzini-dark text-slate-400 py-10 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-display font-bold text-white text-sm">
+                    Proposta Comercial Exclusiva • Mazzini Comunicação Visual
+                </p>
+                <p class="text-xs text-slate-400 mt-1">
+                    Projeto digital desenvolvido sob medida para atuação em Barra Velha e Litoral Norte de SC.
+                </p>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/5554992049275?text=Ol%C3%A1!%20Vi%20a%20proposta%20comercial%20para%20o%20site%20da%20Mazzini%20Comunica%C3%A7%C3%A3o%20Visual%20e%20quero%20garantir%20a%20condi%C3%A7%C3%A3o%20Black%20de%20R%24%20490%2C00!" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="text-xs font-semibold text-mazzini-cyanLight hover:underline">
+                    Dúvidas? Fale no WhatsApp (54) 99204-9275
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÃO FLUTUANTE DO WHATSAPP (CANTO INFERIOR DIREITO) -->
+    <a href="https://wa.me/5554992049275?text=Ol%C3%A1!%20Vi%20a%20proposta%20comercial%20para%20o%20site%20da%20Mazzini%20Comunica%C3%A7%C3%A3o%20Visual%20e%20quero%20garantir%20a%20condi%C3%A7%C3%A3o%20Black%20de%20R%24%20490%2C00!" 
+       target="_blank" 
+       rel="noopener noreferrer"
+       aria-label="Falar no WhatsApp (54) 99204-9275"
+       class="fixed bottom-5 right-5 z-50 group flex items-center gap-3 bg-mazzini-green hover:bg-mazzini-greenHover text-white px-4 py-3.5 rounded-full shadow-2xl shadow-mazzini-green/40 transition-all duration-300 animate-float">
+        <i data-lucide="message-circle" class="w-6 h-6 fill-current"></i>
+        <span class="hidden sm:inline font-display font-bold text-sm pr-1">
+            Aprovar no WhatsApp
+        </span>
+    </a>
+
+    <!-- Scripts de Interatividade e Ícones -->
+    <script>
+        // Inicializar ícones Lucide
+        lucide.createIcons();
+
+        // Mensagens simuladas para os 4 pilares da Mazzini
+        const pillarMessages = [
+            "\"Olá equipe Mazzini! Vim pelo site e gostaria de solicitar um orçamento para Fachada em ACM / Letreiro para minha empresa.\"",
+            "\"Olá equipe Mazzini! Vim pelo site e preciso de orçamento para Adesivação / Envelopamento de frota ou vitrine.\"",
+            "\"Olá equipe Mazzini! Vim pelo site e gostaria de cotar Banners / Lonas personalizadas com instalação.\"",
+            "\"Olá equipe Mazzini! Vim pelo site e quero fazer um orçamento para Materiais Gráficos e Papelaria corporativa.\""
+        ];
+
+        function selectPillar(index) {
+            const buttons = document.querySelectorAll('.pillar-btn');
+            const previewText = document.getElementById('whatsapp-preview-text');
+
+            buttons.forEach((btn, i) => {
+                const icon = btn.querySelector('svg');
+                const badge = btn.querySelector('span');
+                if (i === index) {
+                    btn.classList.remove('border-slate-700/80', 'bg-slate-800/40');
+                    btn.classList.add('border-mazzini-cyan', 'bg-slate-800/90');
+                    if (icon) {
+                        icon.classList.remove('text-slate-400');
+                        icon.classList.add('text-mazzini-cyanLight');
+                    }
+                    if (badge) {
+                        badge.classList.remove('bg-slate-700', 'text-slate-300');
+                        badge.classList.add('bg-mazzini-cyan/20', 'text-mazzini-cyanLight');
+                    }
+                } else {
+                    btn.classList.add('border-slate-700/80', 'bg-slate-800/40');
+                    btn.classList.remove('border-mazzini-cyan', 'bg-slate-800/90');
+                    if (icon) {
+                        icon.classList.add('text-slate-400');
+                        icon.classList.remove('text-mazzini-cyanLight');
+                    }
+                    if (badge) {
+                        badge.classList.add('bg-slate-700', 'text-slate-300');
+                        badge.classList.remove('bg-mazzini-cyan/20', 'text-mazzini-cyanLight');
+                    }
+                }
+            });
+
+            previewText.style.opacity = '0.4';
+            setTimeout(() => {
+                previewText.textContent = pillarMessages[index];
+                previewText.style.opacity = '1';
+            }, 120);
+        }
+    </script>
+</body>
+</html>
